@@ -28,7 +28,7 @@
  beside the keyboard. A cat, asleep.
 
                          RABIN
-            4+ years. Government immigration systems.
+            4+ years. Government systems.
             Pension portals. Insurance consoles. Healthcare
             platforms. Three countries.
 
@@ -43,7 +43,7 @@
 <table align="center">
 <tr>
 <td align="center" width="25%"><h2>4+</h2><sub>YEARS IN PRODUCTION</sub></td>
-<td align="center" width="25%"><h2>3</h2><sub>COUNTRIES<br/>FIJI / VANUATU / INDIA</sub></td>
+<td align="center" width="25%"><h2>3</h2><sub>COUNTRIES<br/>INCLUDING VANUATU / INDIA</sub></td>
 <td align="center" width="25%"><h2>6</h2><sub>CASE STUDIES<br/>ON THE PORTFOLIO</sub></td>
 <td align="center" width="25%"><h2>100</h2><sub>LIGHTHOUSE<br/>ACCESSIBILITY + SEO</sub></td>
 </tr>
