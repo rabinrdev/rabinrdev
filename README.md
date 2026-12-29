@@ -111,8 +111,6 @@
 
 | FEATURE FILM | GENRE | LOGLINE |
 | :-- | :-- | :-- |
-| [**Fiji Immigration - Internal System**](https://rabinr.in/work/fiji-immigration-internal) | Government Platform | The system immigration officers run a country's borders on |
-| [**Fiji Immigration - Citizen Portal**](https://rabinr.in/work/fiji-immigration-external) | Citizen Portal | Visa and permit applications, without the queue |
 | [**PRIMS Member Portal**](https://rabinr.in/work/prims-member-portal) | Pension Platform | A pension account members can actually understand |
 | [**VNPF blo mi**](https://rabinr.in/work/vnpf-blo-mi) | Mobile App | A provident fund in your pocket, across iOS and Android |
 | [**InsureMet**](https://rabinr.in/work/insuremet) | Enterprise Platform | Policies, claims and finance for an insurer, in one console |
